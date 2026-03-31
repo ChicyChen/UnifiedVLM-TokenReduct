@@ -1,0 +1,4 @@
+# Placeholder requirements. Fill in when you have a concrete implementation.
+torch
+transformers
+
